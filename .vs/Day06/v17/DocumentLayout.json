@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|c:\\users\\tn180\\onedrive\\desktop\\thiet ke web\\day06\\day06\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|solutionrelative:day06\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|c:\\users\\tn180\\onedrive\\desktop\\thiet ke web\\day06\\day06\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|solutionrelative:day06\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|c:\\users\\tn180\\onedrive\\desktop\\thiet ke web\\day06\\day06\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|solutionrelative:day06\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|c:\\users\\tn180\\onedrive\\desktop\\thiet ke web\\day06\\day06\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3682172D-81BF-4C27-9278-B331EDBB75D2}|Day06\\Day06.csproj|solutionrelative:day06\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 320,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Views\\Account\\Create.cshtml",
+              "RelativeDocumentMoniker": "Day06\\Views\\Account\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Views\\Account\\Create.cshtml",
+              "RelativeToolTip": "Day06\\Views\\Account\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T09:29:10.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "Day06\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "Day06\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T09:26:18.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Day06\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Day06\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:23:54.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "Day06\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\tn180\\OneDrive\\Desktop\\Thiet ke web\\Day06\\Day06\\Models\\Account.cs",
+              "RelativeToolTip": "Day06\\Models\\Account.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:01:22.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
